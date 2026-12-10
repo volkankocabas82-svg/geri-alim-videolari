@@ -27,4 +27,5 @@ Volkan her iş günü akşamı sohbete iDeal "VİOP (AKD)" ekranının iki gör�
 4. `python3 araclar/viop_akd.py veri.json gorseller/viop/<tarih>.png`; takip/viop.csv'ye satır eklenir; commit/push.
 5. Telegram: Zapier workflow 01a2460b-dbda-7f01-87d0-eb5f78bdb1c8 (run_workflow, photo = raw GitHub URL, caption) — 4 hedef. Bir kez gönder, tekrar deneme.
 6. X ve Instagram için metin sohbette verilir (Volkan paylaşır).
+8. ONAY: Tablo + metin önce Volkan'a gösterilir (gerekirse yalnız test grubuna), Volkan 'gönder' demeden 4 gruba YAYINLANMAZ (10.12.2026 talimatı).
 7. Görselde ve Telegram metninde kaynak / yatırım tavsiyesi uyarısı YAZILMAZ (Volkan'ın tercihi).
