@@ -1,6 +1,7 @@
 """Günlük pay geri alım raporu videosu.
 
 Kullanım: python3 geri_alim.py veri.json cikti.mp4 [--onizleme]
+          python3 geri_alim.py veri.json --carousel KLASOR   (Instagram carousel: 1080x1350 PNG sayfalar, video üretmez)
 veri.json: kap_geri_alim.py çıktısı; isteğe bağlı "notlar": [iki kısa cümle] ve "slogan": "..."
 Notlar verilmezse otomatik üretilir.
 """
@@ -89,6 +90,20 @@ sahneler = [(s_title, 3.8), (s_summary, 4.5),
             (lambda t, dur: s_rank(t, dur, "Lot adedinde ilk 3", by_l, "adet", lambda v: tr(v) + " lot", GOLD,
                                    "Geri alınan pay adedine göre"), 6.0),
             (s_note, 8.0), (kapanis(UST, "Geri Alım Raporu"), 4.5)]
-print(render(sahneler, sys.argv[2], onizleme="--onizleme" in sys.argv))
+if "--carousel" in sys.argv:
+    from PIL import Image, ImageDraw
+    kl = sys.argv[sys.argv.index("--carousel") + 1]; os.makedirs(kl, exist_ok=True)
+    for i, (fn, dur) in enumerate(sahneler):
+        kare = fn(dur - 0.6, dur).convert("RGB")
+        k = 1350 / H; kare = kare.resize((int(W * k), 1350), Image.LANCZOS)
+        sayfa = Image.new("RGB", (W, 1350), BG); sayfa.paste(kare, ((W - kare.width) // 2, 0))
+        d = ImageDraw.Draw(sayfa); d.rectangle([0, 0, W, 8], fill=ACC)
+        text(d, (W - 50, 1300), f"{i + 1}/{len(sahneler)}", SEMI(34), MUTED, 1, "rm")
+        if i < len(sahneler) - 1:
+            text(d, (50, 1300), "Kaydır →", SEMI(34), ACC, 1, "lm")
+        sayfa.save(os.path.join(kl, f"geri-alim-{i + 1:02d}.png"))
+    print("carousel:", kl)
+else:
+    print(render(sahneler, sys.argv[2], onizleme="--onizleme" in sys.argv))
 print(json.dumps({"sirket": N, "toplam_mn": round(TOTAL / 1e6, 1), "tutar_ilk3": [d["kod"] for d in by_t],
                   "lot_ilk3": [d["kod"] for d in by_l], "notlar": NOTLAR}, ensure_ascii=False))
