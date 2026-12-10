@@ -18,3 +18,12 @@ Elde tutma verisi (MTF, Trend): izleyicinin yarısı ilk 30-40 sn'de ayrılıyor
 2. Açıklamaya bölümler (0:00 Giriş, kriterler, sonuçlar) zaman damgalarıyla.
 3. Kapak (araclar tasarımı), "TradingView Tarama Serisi" oynatma listesi, çocuklara özel değil, Eğitim kategorisi.
 4. Mevcut videolar yeniden yüklenmez (izlenmeler sıfırlanmasın).
+
+## VİOP XU030 AKD akşam tablosu (10 Aralık 2026'dan itibaren)
+Volkan her iş günü akşamı sohbete iDeal "VİOP (AKD)" ekranının iki görüntüsünü (Gün ve Vade Başı, sembol F_XU030<AAYY>) ve o günün APS rakamını yükler. Sonrası ONAY BEKLEMEDEN:
+1. Ekranlardan ALANLAR/SATANLAR (ilk 5 + Diğer; net miktar, N %, maliyet) okunur. Kesik maliyetler tam sayıya yuvarlanır.
+2. Fiyat ve hacim: TradingView BIST:XU030D1! 1D (hacim = kontrat; kontrol: iDeal Genel Toplam / 2). Önceki gün değerleri ve önceki APS takip/viop.csv'den; yoksa TradingView'in önceki barı, APS yoksa okta "—".
+3. Vadeye kalan gün = bugünden sonraki işlem günleri, vade günü dahil (vade: çift ayların son iş günü; resmi tatiller hariç).
+4. `python3 araclar/viop_akd.py veri.json gorseller/viop/<tarih>.png`; takip/viop.csv'ye satır eklenir; commit/push.
+5. Telegram: Zapier workflow 01a2460b-dbda-7f01-87d0-eb5f78bdb1c8 (run_workflow, photo = raw GitHub URL, caption) — 4 hedef. Bir kez gönder, tekrar deneme.
+6. X ve Instagram için metin sohbette verilir (Volkan paylaşır).

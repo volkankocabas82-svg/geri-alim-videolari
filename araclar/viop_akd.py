@@ -94,7 +94,8 @@ for i, (ad, v, o, gs) in enumerate(oklar):
     yaz((cx, 490), gs, SEMI(22), YAZI, "mm")
     p = pct(v, o)
     yaz((cx, 522), f"{'+' if p >= 0 else '−'}%{tr(abs(p), 2)}", SEMI(20), YESIL if p >= 0 else KIRMIZI, "mm")
-yaz((300, 600), "Önceki güne göre · hacim: kontrat", REG(18), SOLUK, "mm")
+yaz((300, 590), "Önceki güne göre · hacim: kontrat", REG(18), SOLUK, "mm")
+yaz((300, 625), "Kaynak: iDeal AKD · Yatırım tavsiyesi değildir", REG(17), SOLUK, "mm")
 
 # Vadeye kalan gün halkası
 kutu(590, 300, 850, 670)
