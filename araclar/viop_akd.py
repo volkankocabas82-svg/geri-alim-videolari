@@ -9,7 +9,8 @@ veri.json:
   "gun_alicilar":   [...aynı biçim...],
   "gun_saticilar":  [...aynı biçim...],
   "fiyat": 13919, "fiyat_onceki": 13660,
-  "hacim": 295206, "hacim_onceki": 279049,
+  "hacim": 295206, "hacim_onceki": 279049,   # kontrat
+  "hacim_tl": 40776800000,                     # isteğe bağlı: TL hacim (yoksa yalnız kontrat gösterilir)
   "aps": 496527, "aps_onceki": 490000,
   "kalan_gun": 16
 }
@@ -85,7 +86,8 @@ kutu(30, 300, 570, 670)
 pct = lambda a, b: (a / b - 1) * 100 if b else 0
 oklar = [("FİYAT", V["fiyat"], V["fiyat_onceki"], tr(V["fiyat"])),
          ("APS", V["aps"], V["aps_onceki"], tr(V["aps"])),
-         ("HACİM", V["hacim"], V["hacim_onceki"], tr(V["hacim"]))]
+         ("HACİM", V["hacim"], V["hacim_onceki"],
+          f"{tr(V['hacim_tl'] / 1e9, 1)} mlr TL" if V.get("hacim_tl") else tr(V["hacim"]))]
 for i, (ad, v, o, gs) in enumerate(oklar):
     cx = 125 + i * 175
     yukari = v >= o
@@ -94,7 +96,9 @@ for i, (ad, v, o, gs) in enumerate(oklar):
     yaz((cx, 490), gs, SEMI(22), YAZI, "mm")
     p = pct(v, o)
     yaz((cx, 522), f"{'+' if p >= 0 else '−'}%{tr(abs(p), 2)}", SEMI(20), YESIL if p >= 0 else KIRMIZI, "mm")
-yaz((300, 600), "Önceki güne göre · hacim: kontrat", REG(18), SOLUK, "mm")
+yaz((300, 590), "Önceki güne göre değişim", REG(18), SOLUK, "mm")
+if V.get("hacim_tl"):
+    yaz((475, 555), f"{tr(V['hacim'])} kontrat", REG(17), SOLUK, "mm")
 
 # Vadeye kalan gün halkası
 kutu(590, 300, 850, 670)
