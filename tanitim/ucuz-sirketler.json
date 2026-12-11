@@ -1,0 +1,9 @@
+{"kapak": "/home/claude/kapak-ucuz-sirketler.png",
+ "kanca": ["Ucuz ama", "kârlı şirketleri", "nasıl bulursun?"],
+ "alt": "Ucuz Şirketler taraması: 5 kriter",
+ "sure": "2 dakika 26 saniye",
+ "gruplar": [
+  ["Evren", "ACC", ["Endeks: BIST Yıldız"]],
+  ["Ucuzluk", "GRN", ["F/K 0 ile 2 arası", "PEG (FKY) 0 ile 1 arası"]],
+  ["Kârlılık", "GOLD", ["Özsermaye getirisi %20 üzeri", "Maddi özkaynak getirisi %20 üzeri"]]
+ ]}
