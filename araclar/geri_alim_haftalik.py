@@ -16,6 +16,7 @@ for f in sorted(glob.glob(sys.argv[1])):
                 if ds.match(c[1]):
                     kod=[x.strip() for x in c[0].split(',') if re.fullmatch(r'[A-Z0-9]{4,6}',x.strip())]
                     if not kod: break
+                    if re.fullmatch(r'\d{1,2}[./]\d{1,2}[./]\d{4}', c[2]): break  # program dönemi satırı (başlangıç|bitiş), işlem değil
                     try: q,p=num(c[2]),num(c[4])
                     except ValueError: break
                     if q>0 and p>0: kayit.setdefault((kod[0],g),{}).setdefault(d['id'],[]).append((q,p))

@@ -24,6 +24,8 @@ for f in sys.argv[3:]:
                 kodlar = [x.strip() for x in cells[0].split(',') if re.fullmatch(r'[A-Z0-9]{4,6}', x.strip())]
                 if not kodlar:
                     continue
+                if re.fullmatch(r'\d{1,2}[./]\d{1,2}[./]\d{4}', cells[2]):
+                    continue  # program dönemi satırı (başlangıç|bitiş), işlem değil
                 try:
                     q, p = num(cells[2]), num(cells[4])
                 except ValueError:
