@@ -32,4 +32,28 @@ for i,a in enumerate(S[:15]):
     y+=48
 d.text((50,Hh-28),"Kaynak: KAP · Yatırım tavsiyesi değildir.",font=REG(22),fill=MUTED,anchor="lm")
 d.text((W-50,Hh-28),"X: Volkan_K0CABAS",font=SEMI(22),fill=MUTED,anchor="rm")
-im.save(sys.argv[1])
+d.text((W-50,62),"1/3",font=SEMI(28),fill=MUTED,anchor="rm")
+im.save(sys.argv[1].replace(".png","-1.png"))
+
+# --- devam sayfaları: kalan tüm şirketler ---
+import math
+kalan=S[15:]; per=27; n=math.ceil(len(kalan)/per); toplam_sayfa=n+1
+for p in range(n):
+    im=Image.new('RGB',(W,Hh),BG); d=ImageDraw.Draw(im); d.rectangle([0,0,W,8],fill=ACC)
+    d.text((50,48),"HAFTALIK PAY GERİ ALIM RAPORU",font=SEMI(30),fill=ACC)
+    d.text((50,90),"7 – 11 Aralık 2026 · devamı",font=BOLD(46),fill=TXT)
+    d.text((W-50,62),f"{p+2}/{toplam_sayfa}",font=SEMI(28),fill=MUTED,anchor="rm")
+    y=170; d.rounded_rectangle([50,y,W-50,y+50],12,fill=CARD)
+    for x,t,a in cols: d.text((x,y+25),t,font=SEMI(20),fill=MUTED,anchor="lm" if a=="l" else "rm")
+    y+=56
+    for j,a in enumerate(kalan[p*per:(p+1)*per]):
+        i=15+p*per+j
+        if j%2==0: d.rectangle([50,y-3,W-50,y+36],fill=(16,22,30))
+        vals=[str(i+1),a['kod'],tr(a['adet']),tr(a['ort'],2),tr(a['tutar']),f"{a['gun']}/5"]
+        fs=[REG(22),BOLD(24),SEMI(22),SEMI(22),BOLD(22),SEMI(20)]; cl=[MUTED,TXT,ACC,ORG,GRN,GOLD if a['gun']==5 else MUTED]
+        for (x,_,al),v,f,c in zip(cols,vals,fs,cl): d.text((x,y+17),v,font=f,fill=c,anchor="lm" if al=="l" else "rm")
+        y+=40
+    d.text((50,Hh-28),"Kaynak: KAP · Yatırım tavsiyesi değildir.",font=REG(22),fill=MUTED,anchor="lm")
+    d.text((W-50,Hh-28),"X: Volkan_K0CABAS",font=SEMI(22),fill=MUTED,anchor="rm")
+    im.save(sys.argv[1].replace('.png',f'-{p+2}.png'))
+print(toplam_sayfa)
