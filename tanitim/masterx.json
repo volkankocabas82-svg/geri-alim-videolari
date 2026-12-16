@@ -1,0 +1,10 @@
+{"kapak": "/home/claude/kapak-masterx.png",
+ "kanca": ["Gün içinde", "17 gösterge aynı", "yönü gösterirse?"],
+ "alt": "MasterX taraması: 15 dakikalık grafik",
+ "sure": "6 dakika 34 saniye",
+ "gruplar": [
+  ["Hacim", "ACC", ["15 dk hacim 100 bin üzeri", "Bağıl hacim 1,4 üzeri", "Günlük değişim %10 altında"]],
+  ["Trend gücü", "GRN", ["ADX(14) 20 üzeri", "DMI: pozitif, negatifin üzerinde"]],
+  ["Ortalamalar", "GOLD", ["Fiyat EMA 20 / 50 / 200 üzerinde", "Fiyat SMA 5 / 20 / 50 / 200 üzerinde", "Hull MA(9) ve Parabolic SAR üzerinde"]],
+  ["Momentum", "ORG", ["MACD sinyalin üzerinde", "MFI 40, CMF 0,2 üzeri", "Stokastik RSI: K ≥ D"]]
+ ]}

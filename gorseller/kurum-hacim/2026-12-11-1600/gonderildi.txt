@@ -1,0 +1,3 @@
+2026-12-11 16:04 TSİ
+Sayfa 1: 4/4 hedef ok (test 467, borsa-analiz 12722, yatirim-enstitusu 4587, ozkan-filiz-akademi 13850)
+Sayfa 2: 4/4 hedef ok (468, 12723, 4588, 13851)

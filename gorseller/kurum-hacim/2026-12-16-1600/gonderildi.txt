@@ -1,0 +1,3 @@
+zaman: 2026-12-16 16:04 (TSİ)
+sayfa1: tamam (4/4 hedef, failed boş)
+sayfa2: tamam (4/4 hedef, failed boş)
