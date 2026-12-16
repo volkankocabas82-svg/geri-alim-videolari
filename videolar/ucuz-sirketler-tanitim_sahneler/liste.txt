@@ -1,0 +1,6 @@
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_00.mp4'
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_01.mp4'
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_02.mp4'
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_03.mp4'
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_04.mp4'
+file '/home/claude/geri-alim-videolari/videolar/ucuz-sirketler-tanitim_sahneler/sahne_05.mp4'
