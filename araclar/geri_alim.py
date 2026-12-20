@@ -86,7 +86,11 @@ def s_note(t, dur):
     return fade(im, t, dur)
 
 
-sahneler = [(s_title, 3.8), (s_summary, 4.5),
+TOPLAM_METIN = (tr(TOTAL / 1e9, 1) + " mlr TL") if TOTAL >= 1e9 else (tr(TOTAL / 1e6, 0) + " mn TL")
+# 20 Aralık 2026: başlık kartı + özet sahnesi yerine ilk karede rakamı gösteren açılış (ortak.kanca)
+s_acilis = kanca(UST, TARIH.replace("i", "İ").upper(), [f"{N} şirket", "kendi hissesini aldı"], "≈ " + TOPLAM_METIN,
+                 ["En büyük alım", f"{by_t[0]['kod']} · {mn(by_t[0]['tutar'])}"], GRN)
+sahneler = [(s_acilis, 3.5),
             (lambda t, dur: s_rank(t, dur, "Tutarda ilk 3", by_t, "tutar", mn, GRN, "Harcanan TL'ye göre"), 6.5),
             (lambda t, dur: s_rank(t, dur, "Lot adedinde ilk 3", by_l, "adet", lambda v: tr(v) + " lot", GOLD,
                                    "Geri alınan pay adedine göre"), 6.0),

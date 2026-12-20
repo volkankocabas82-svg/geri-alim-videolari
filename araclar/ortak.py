@@ -139,6 +139,36 @@ def kartlar(d, t, maddeler, y, renkler, bas=0.5, ara=1.6, boy=52):
     return y
 
 
+def _sigdir(d, s, boyut, maxw, f=BOLD):
+    while boyut > 40 and d.textlength(s, font=f(boyut)) > maxw:
+        boyut -= 4
+    return f(boyut), boyut
+
+
+def kanca(ust, ust_satir, buyuk, vurgu, alt, vurgu_renk=TXT):
+    """Açılış sahnesi (20 Aralık 2026): videonun İLK KARESİ boş ekran ya da başlık kartı değil, günün çarpıcı
+    rakamı olur; Reels/TikTok/Shorts'ta kaydırıp geçen kişi ilk anda rakamı görür. Giriş animasyonu yok
+    (t=0'da her şey ekranda), yalnız sonda kısa geçiş var.
+    ust_satir: küçük üst satır (tarih vb.), buyuk: 1-2 kısa satır (ör. ["61 şirket", "kendi hissesini aldı"]),
+    vurgu: büyük renkli rakam (ör. "1,6 mlr TL"), alt: açıklama metni ya da satır listesi."""
+    def fn(t, dur):
+        im, d = base(ust)
+        text(d, (W // 2, 520), ust_satir, SEMI(46), ACC, 1, "mm")
+        y = 700
+        for ln in buyuk:
+            f, b = _sigdir(d, ln, 118, W - 140)
+            text(d, (W // 2, y), ln, f, TXT, 1, "mm"); y += int(b * 1.2)
+        f, b = _sigdir(d, vurgu, 190, W - 120)
+        y += int(b * 0.45)
+        text(d, (W // 2, y), vurgu, f, vurgu_renk, 1, "mm"); y += int(b * 0.95)
+        for parca in ([alt] if isinstance(alt, str) else alt):
+            for ln in wrap(d, parca, SEMI(50), W - 160)[:2]:
+                text(d, (W // 2, y), ln, SEMI(50), MUTED, 1, "mm"); y += 68
+        a = min(1, (dur - t) / 0.35)
+        return im if a >= 1 else Image.blend(Image.new("RGB", (W, H), BG), im, max(0, a))
+    return fn
+
+
 def kapanis(ust, seri_adi, dur_fo=0.6):
     def fn(t, dur):
         im, d = base(ust)

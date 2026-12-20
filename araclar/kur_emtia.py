@@ -95,7 +95,11 @@ def s_ekonomist(t, dur):
     return fade(im, t, dur)
 
 
-sahneler = [(s_title, 3.5)] + [(s_varlik(A, RENKLER[i % len(RENKLER)]), 6.5) for i, A in enumerate(V["varliklar"])]
+_A = V["varliklar"][0]
+# 20 Aralık 2026: ilk karede rakam (ortak.kanca); eski s_title yedek olarak duruyor
+s_acilis = kanca(UST, TARIH.upper(), [_A["ad"]], _A["fiyat"] + _A.get("birim", ""),
+                 (_A.get("etiket", "") + ". " + _A.get("not", "")).strip(". "), RENKLER[0])
+sahneler = [(s_acilis, 3.0)] + [(s_varlik(A, RENKLER[i % len(RENKLER)]), 6.5) for i, A in enumerate(V["varliklar"])]
 if V.get("ekonomist"):
     sahneler.append((s_ekonomist, 2.5 + 2.0 * len(V["ekonomist"])))
 sahneler.append((kapanis(UST, "Kur & Emtia Görünümü"), 4.0))

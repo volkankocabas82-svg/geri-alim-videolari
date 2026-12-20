@@ -123,7 +123,13 @@ def s_not(t, dur):
     return fade(im, t, dur)
 
 
-sahneler = [(s_title, 3.5), (s_endeks, 6.5), (s_liste("En çok yükselenler", V["yukselen"], GRN), 5.5),
+_yon = "yükselişle" if X["degisim"] > 0 else "düşüşle" if X["degisim"] < 0 else "yatay"
+_dagilim = (f"{V['azalan']} hisse düştü, {V['artan']} hisse yükseldi" if V["azalan"] >= V["artan"]
+            else f"{V['artan']} hisse yükseldi, {V['azalan']} hisse düştü")
+# 20 Aralık 2026: ilk karede rakam (ortak.kanca); eski s_title yedek olarak duruyor
+s_acilis = kanca(UST, TARIH.upper(), ["BIST 100 günü", f"{_yon} kapattı"], f"{ok(X['degisim'])} {pct(X['degisim'])}",
+                 [f"{tr(X['kapanis'], 2)} puan", _dagilim], renk(X["degisim"]))
+sahneler = [(s_acilis, 3.5), (s_endeks, 6.5), (s_liste("En çok yükselenler", V["yukselen"], GRN), 5.5),
             (s_liste("En çok düşenler", V["dusen"], RED), 5.5), (s_sektor, 6.5), (s_piyasa, 5.5)]
 if V.get("notlar"):
     sahneler.append((s_not, 2.5 + 2.0 * len(V["notlar"])))
