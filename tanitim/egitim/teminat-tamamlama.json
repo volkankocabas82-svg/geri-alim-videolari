@@ -1,0 +1,77 @@
+{
+ "ust": "Borsa Sözlüğü",
+ "dosya": "teminat-tamamlama",
+ "sahneler": [
+  {
+   "renk": "ACC",
+   "baslik": [
+    "VİOP'ta",
+    "teminat çağrısı",
+    "ne demek?"
+   ],
+   "kart": [
+    "Kaldıraçlı pozisyonların ne kadar sıkıştığını gösteren bir veri."
+   ]
+  },
+  {
+   "etiket": "Tanım",
+   "renk": "ACC",
+   "baslik": [
+    "Teminat",
+    "tamamlama çağrısı"
+   ],
+   "alt": "Zarardaki pozisyonlardan istenen ek teminat",
+   "kart": [
+    "Hesaptaki teminat sürdürme seviyesinin altına inerse ek para istenir.",
+    "Takasbank toplam tutarı her gün yayımlar."
+   ]
+  },
+  {
+   "etiket": "Yüksekse",
+   "renk": "RED",
+   "baslik": [
+    "Kaldıraç",
+    "sıkışıyor"
+   ],
+   "kart": [
+    "Çok sayıda pozisyon zararda ve ek teminat gerekiyor.",
+    "Teminat yatırılmazsa pozisyonlar kapatılabilir; bu da hareketleri sertleştirebilir."
+   ]
+  },
+  {
+   "etiket": "Düşükse",
+   "renk": "GRN",
+   "baslik": [
+    "Pozisyonlar",
+    "dengede"
+   ],
+   "kart": [
+    "Pozisyonların çoğu teminatla karşılanıyor.",
+    "Zorunlu kapanış baskısı daha düşük."
+   ]
+  },
+  {
+   "etiket": "Nasıl okunur?",
+   "renk": "GOLD",
+   "baslik": [
+    "Medyanla",
+    "karşılaştır"
+   ],
+   "kart": [
+    "Tek günün rakamı değil, son 60 günün ortasına göre konumu önemli.",
+    "Yön sinyali değildir: hangi tarafın sıkıştığını söylemez."
+   ]
+  },
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Her sabah",
+    "teminat grafiği"
+   ],
+   "kart": [
+    "Teminat verisini takip ediyor muydun? Yorumlara yaz."
+   ],
+   "son": true
+  }
+ ]
+}

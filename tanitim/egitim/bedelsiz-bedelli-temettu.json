@@ -1,0 +1,77 @@
+{
+ "ust": "Borsa Sözlüğü",
+ "dosya": "bedelsiz-bedelli-temettu",
+ "sahneler": [
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Bedelsiz,",
+    "bedelli,",
+    "temettü"
+   ],
+   "alt": "KAP'ta görünce ne anlamalısın?",
+   "kart": [
+    "En çok karıştırılan üç kurumsal işlem."
+   ]
+  },
+  {
+   "etiket": "Bedelsiz",
+   "renk": "ACC",
+   "baslik": [
+    "Bedava hisse",
+    "değil"
+   ],
+   "kart": [
+    "Şirket iç kaynaklarını sermayeye ekler, ortaklara yeni pay verir.",
+    "Şirketin değeri değişmez; hisse fiyatı aynı oranda düzeltilir."
+   ]
+  },
+  {
+   "etiket": "Bedelli",
+   "renk": "ORG",
+   "baslik": [
+    "Şirket",
+    "para topluyor"
+   ],
+   "kart": [
+    "Ortaklar yeni payları belirlenen fiyattan alma hakkına sahiptir (rüçhan hakkı).",
+    "Toplanan para nereye gidecek: yatırım mı, borç ödeme mi? Ona bak."
+   ]
+  },
+  {
+   "etiket": "Temettü",
+   "renk": "GRN",
+   "baslik": [
+    "Kârdan",
+    "nakit pay"
+   ],
+   "kart": [
+    "Şirket kârının bir kısmını ortaklarına dağıtır.",
+    "Hak kullanım günü hisse fiyatı temettü tutarı kadar düzeltilir."
+   ]
+  },
+  {
+   "etiket": "Dikkat",
+   "renk": "RED",
+   "baslik": [
+    "Tarih",
+    "her şeydir"
+   ],
+   "kart": [
+    "Temettü için hak kullanım tarihinden önce hissede olmak gerekir.",
+    "Bölünme günü fiyat ekranda düşük görünür; bu bir değer kaybı değildir."
+   ]
+  },
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Her sabah",
+    "önemli KAP bildirimleri"
+   ],
+   "kart": [
+    "Hangisini görünce daha çok dikkat ediyorsun? Yorumlara yaz."
+   ],
+   "son": true
+  }
+ ]
+}

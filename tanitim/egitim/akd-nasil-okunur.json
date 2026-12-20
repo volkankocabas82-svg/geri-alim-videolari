@@ -1,0 +1,87 @@
+{
+ "ust": "Borsa Sözlüğü",
+ "dosya": "akd-nasil-okunur",
+ "sahneler": [
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Bugün kim aldı,",
+    "kim sattı?"
+   ],
+   "kart": [
+    "Aracı kurum dağılımı (AKD) bu sorunun cevabı.",
+    "Ama doğru okumazsan yanıltır."
+   ]
+  },
+  {
+   "etiket": "Tanım",
+   "renk": "ACC",
+   "baslik": [
+    "AKD nedir?"
+   ],
+   "alt": "Hangi kurum ne kadar aldı, ne kadar sattı",
+   "kart": [
+    "Net alıcı: aldığı, sattığından fazla olan kurum.",
+    "Net satıcı: sattığı, aldığından fazla olan kurum."
+   ]
+  },
+  {
+   "etiket": "Kural 1",
+   "renk": "GOLD",
+   "baslik": [
+    "Kurum ≠",
+    "nihai yatırımcı"
+   ],
+   "kart": [
+    "Bir kurumun arkasında binlerce müşteri olabilir.",
+    "\"Bank of America aldı\" demek tek bir büyük oyuncu aldı demek değildir."
+   ]
+  },
+  {
+   "etiket": "Kural 2",
+   "renk": "GOLD",
+   "baslik": [
+    "Tek gün",
+    "yanıltır"
+   ],
+   "kart": [
+    "Bir günlük net alım gürültü olabilir.",
+    "Aynı kurumun günlerce aynı yönde kalması daha anlamlıdır."
+   ]
+  },
+  {
+   "etiket": "Kural 3",
+   "renk": "GOLD",
+   "baslik": [
+    "Maliyete bak"
+   ],
+   "kart": [
+    "Büyük alıcının ortalama maliyeti fiyatın neresinde?",
+    "Fiyat bu maliyetin altına inerse satış baskısı artabilir."
+   ]
+  },
+  {
+   "etiket": "Kural 4",
+   "renk": "GOLD",
+   "baslik": [
+    "Takasla",
+    "birlikte oku"
+   ],
+   "kart": [
+    "AKD günün işlemidir; takas ise elde tutulan pozisyon.",
+    "İkisi aynı yönü gösteriyorsa resim netleşir."
+   ]
+  },
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Her iş günü",
+    "kurum hacim analizi"
+   ],
+   "kart": [
+    "Sen AKD'ye bakarak işlem yapıyor musun? Yorumlara yaz."
+   ],
+   "son": true
+  }
+ ]
+}

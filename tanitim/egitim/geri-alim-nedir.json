@@ -1,0 +1,89 @@
+{
+ "ust": "Borsa Sözlüğü",
+ "dosya": "geri-alim-nedir",
+ "sahneler": [
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Şirket neden",
+    "kendi hissesini",
+    "alır?"
+   ],
+   "kart": [
+    "Geçen hafta 61 şirket kendi hissesine ≈1,6 milyar TL harcadı.",
+    "Peki bu ne anlatıyor?"
+   ]
+  },
+  {
+   "etiket": "Tanım",
+   "renk": "ACC",
+   "baslik": [
+    "Pay geri alımı"
+   ],
+   "alt": "Şirketin kendi hissesini borsadan alması",
+   "kart": [
+    "Yönetim kurulunun onayladığı bir program çerçevesinde yapılır.",
+    "Her alım KAP'a bildirilir: adet, fiyat, tutar."
+   ]
+  },
+  {
+   "etiket": "Neden 1",
+   "renk": "GRN",
+   "baslik": [
+    "Hisse",
+    "ucuz görülüyor"
+   ],
+   "kart": [
+    "Yönetim, fiyatın şirketin değerinin altında kaldığını düşünebilir.",
+    "Kendi parasıyla alması bir güven mesajı olarak okunur."
+   ]
+  },
+  {
+   "etiket": "Neden 2",
+   "renk": "GRN",
+   "baslik": [
+    "Hisse başına",
+    "kâr artar"
+   ],
+   "kart": [
+    "Dolaşımdaki pay azalınca kâr daha az paya bölünür.",
+    "Ortaklara temettüden farklı bir dönüş yolu."
+   ]
+  },
+  {
+   "etiket": "Dikkat",
+   "renk": "RED",
+   "baslik": [
+    "Yükseliş",
+    "garantisi değil"
+   ],
+   "kart": [
+    "Geri alım tek başına fiyatı yukarı taşımaz.",
+    "Bazen düşüşü yavaşlatmak için yapılır ve şirketin nakdini azaltır."
+   ]
+  },
+  {
+   "etiket": "Nasıl okunur?",
+   "renk": "GOLD",
+   "baslik": [
+    "Lot değil,",
+    "tutar konuşur"
+   ],
+   "kart": [
+    "Milyonlarca lot küçük bir tutar olabilir: TL karşılığına bak.",
+    "Tek güne değil, kaç gün üst üste aldığına bak."
+   ]
+  },
+  {
+   "renk": "ACC",
+   "baslik": [
+    "Her iş günü",
+    "geri alım raporu"
+   ],
+   "kart": [
+    "Sence hangisi daha güçlü sinyal: tutar mı, süreklilik mi? Yorumlara yaz."
+   ],
+   "son": true
+  }
+ ]
+}
