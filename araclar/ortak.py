@@ -13,9 +13,15 @@ BOLD = lambda s: _font("InterDisplay-Bold.otf", s)
 SEMI = lambda s: _font("Inter-SemiBold.otf", s)
 REG = lambda s: _font("Inter-Regular.otf", s)
 
-BG = (11, 17, 32); CARD = (21, 30, 52); LINE = (40, 54, 86)
-TXT = (240, 244, 252); MUTED = (148, 163, 190); ACC = (59, 151, 255)
-GRN = (52, 211, 153); RED = (248, 113, 113); GOLD = (251, 191, 36); ORG = (251, 146, 60)
+TEMA = os.environ.get("TEMA", "koyu")  # "koyu" (varsayılan) ya da "acik"; yalnız sosyal medya görselleri için
+if TEMA == "acik":
+    BG = (246, 248, 251); CARD = (255, 255, 255); LINE = (223, 228, 236)
+    TXT = (15, 23, 42); MUTED = (100, 116, 139); ACC = (29, 98, 214)
+    GRN = (21, 150, 90); RED = (214, 48, 49); GOLD = (196, 132, 0); ORG = (217, 102, 18)
+else:
+    BG = (11, 17, 32); CARD = (21, 30, 52); LINE = (40, 54, 86)
+    TXT = (240, 244, 252); MUTED = (148, 163, 190); ACC = (59, 151, 255)
+    GRN = (52, 211, 153); RED = (248, 113, 113); GOLD = (251, 191, 36); ORG = (251, 146, 60)
 HANDLE = "@Volkan_K0CABAS"
 AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 GUNLER = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi', 'Pazar']
